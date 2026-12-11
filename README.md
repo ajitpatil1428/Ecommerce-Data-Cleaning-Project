@@ -42,3 +42,7 @@ Working with Pandas and NumPy.
 Handling missing and duplicate values.
 Exploratory Data Analysis (EDA).
 Data Visualization using Power BI.
+
+## Power BI Dashboard Preview
+
+![Power BI Dashboard](e_commerce_dashboard.png)
