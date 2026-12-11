@@ -43,6 +43,6 @@ Handling missing and duplicate values.
 Exploratory Data Analysis (EDA).
 Data Visualization using Power BI.
 
-## Power BI Dashboard Preview
+# Power BI Dashboard Preview
 
-![Power BI Dashboard](dashboard.png)
+![E-Commerce Power BI Dashboard](e_commerce_Dashboard.png)
