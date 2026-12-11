@@ -45,4 +45,4 @@ Data Visualization using Power BI.
 
 ## Power BI Dashboard Preview
 
-![Power BI Dashboard](e_commerce_dashboard.png)
+![Power BI Dashboard](dashboard.png)
